@@ -1,6 +1,6 @@
 {
-  "generation": 35,
-  "updated_at": "2026-11-28T11:46:37.527706+00:00",
+  "generation": 36,
+  "updated_at": "2026-11-28T17:42:44.718871+00:00",
   "grid_combinations_used": 12,
   "assets": {
     "BTC/EUR": {
@@ -51,9 +51,9 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -10.068,
-            "out_of_sample_return_pct": 0.0,
-            "profit_factor": 0.63,
+            "in_sample_return_pct": -9.404,
+            "out_of_sample_return_pct": -0.985,
+            "profit_factor": 0.03,
             "sample_trades": 12
           }
         }
@@ -108,9 +108,9 @@
           "walk_forward_score": -1.0,
           "metrics": {
             "in_sample_return_pct": -6.705,
-            "out_of_sample_return_pct": 0.0,
-            "profit_factor": 0.61,
-            "sample_trades": 7
+            "out_of_sample_return_pct": -1.106,
+            "profit_factor": 0.01,
+            "sample_trades": 8
           }
         }
       }
@@ -119,20 +119,20 @@
       "strategies": {
         "trend_pullback": {
           "params": {
-            "fast_ema": 21,
-            "slow_ema": 110,
+            "fast_ema": 15,
+            "slow_ema": 89,
             "rsi_low": 38.0,
             "rsi_high": 58.0,
-            "stop_atr_mult": 2.2,
+            "stop_atr_mult": 1.9,
             "tp_atr_mult": 3.8,
             "trail_atr_mult": 2.0
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -1.12,
-            "out_of_sample_return_pct": -1.415,
-            "profit_factor": 0.08,
-            "sample_trades": 3
+            "in_sample_return_pct": -1.195,
+            "out_of_sample_return_pct": -2.331,
+            "profit_factor": 0.06,
+            "sample_trades": 4
           }
         },
         "donchian_breakout": {
@@ -175,19 +175,19 @@
       "strategies": {
         "trend_pullback": {
           "params": {
-            "fast_ema": 28,
-            "slow_ema": 75,
+            "fast_ema": 15,
+            "slow_ema": 89,
             "rsi_low": 38.0,
             "rsi_high": 58.0,
-            "stop_atr_mult": 1.6,
+            "stop_atr_mult": 1.9,
             "tp_atr_mult": 3.8,
             "trail_atr_mult": 2.0
           },
-          "walk_forward_score": -0.8198,
+          "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -2.636,
-            "out_of_sample_return_pct": 0.741,
-            "profit_factor": 0.85,
+            "in_sample_return_pct": -3.061,
+            "out_of_sample_return_pct": 0.412,
+            "profit_factor": 0.74,
             "sample_trades": 8
           }
         },
@@ -219,10 +219,10 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -4.164,
+            "in_sample_return_pct": -3.188,
             "out_of_sample_return_pct": 0.033,
-            "profit_factor": 1.25,
-            "sample_trades": 7
+            "profit_factor": 1.26,
+            "sample_trades": 6
           }
         }
       }
