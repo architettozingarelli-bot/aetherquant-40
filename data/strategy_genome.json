@@ -1,6 +1,6 @@
 {
-  "generation": 39,
-  "updated_at": "2026-11-29T14:02:06.903856+00:00",
+  "generation": 40,
+  "updated_at": "2026-11-29T19:53:07.038862+00:00",
   "grid_combinations_used": 12,
   "assets": {
     "BTC/EUR": {
@@ -154,19 +154,19 @@
         },
         "mean_reversion_bb": {
           "params": {
-            "bb_period": 20,
-            "bb_std": 1.85,
-            "rsi_oversold": 30.0,
+            "bb_period": 18,
+            "bb_std": 2.25,
+            "rsi_oversold": 35.0,
             "stop_atr_mult": 1.8,
-            "tp_atr_mult": 3.2,
+            "tp_atr_mult": 2.6,
             "trail_atr_mult": 1.6
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -6.423,
-            "out_of_sample_return_pct": -1.28,
-            "profit_factor": 0.03,
-            "sample_trades": 8
+            "in_sample_return_pct": -5.079,
+            "out_of_sample_return_pct": -2.68,
+            "profit_factor": 0.12,
+            "sample_trades": 10
           }
         }
       }
