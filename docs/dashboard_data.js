@@ -3,9 +3,9 @@ window.BOT_DASHBOARD_DATA = {
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-11-28T23:39:40.229441+00:00",
+  "last_run_at": "2026-11-29T01:00:36.347353+00:00",
   "last_optimized_at": "2026-11-28T23:39:40.229441+00:00",
-  "cycle_count": 217,
+  "cycle_count": 218,
   "summary": {
     "initial_capital_eur": 40.0,
     "total_ecosystem_eur": 38.39,
@@ -23,8 +23,8 @@ window.BOT_DASHBOARD_DATA = {
     "current_drawdown_pct": 4.03,
     "current_tier": 1,
     "current_tier_name": "Seed Explorer",
-    "last_regime_summary": "RANGE_ACCUMULATION",
-    "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)"
+    "last_regime_summary": "BEAR_DEFENSIVE",
+    "last_selected_strategy": "Scudo Liquidità EUR (Difesa)"
   },
   "self_improvement": {
     "generation": 37,
@@ -290,11 +290,11 @@ window.BOT_DASHBOARD_DATA = {
   },
   "market_overview": {
     "BTC/EUR": {
-      "price_eur": 54317.3,
+      "price_eur": 54149.6,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 35.85,
-      "rsi": 43.85,
-      "atr_pct": 0.5,
+      "adx": 35.76,
+      "rsi": 39.42,
+      "atr_pct": 0.46,
       "slope_pct": -0.194,
       "confidence": 0.63,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.19%): attiva difesa capitale.",
@@ -303,12 +303,12 @@ window.BOT_DASHBOARD_DATA = {
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "ETH/EUR": {
-      "price_eur": 1506.38,
+      "price_eur": 1501.85,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 38.27,
-      "rsi": 41.42,
-      "atr_pct": 0.59,
-      "slope_pct": -0.291,
+      "adx": 38.55,
+      "rsi": 37.64,
+      "atr_pct": 0.56,
+      "slope_pct": -0.292,
       "confidence": 0.64,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.29%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
@@ -316,27 +316,27 @@ window.BOT_DASHBOARD_DATA = {
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "SOL/EUR": {
-      "price_eur": 64.57,
-      "regime": "RANGE_ACCUMULATION",
-      "adx": 37.98,
-      "rsi": 44.52,
-      "atr_pct": 0.66,
-      "slope_pct": -0.097,
-      "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=38.0, RSI=44.5): ideale per Mean-Reversion selettiva.",
-      "selected_strategy": "mean_reversion_bb",
+      "price_eur": 64.23,
+      "regime": "BEAR_DEFENSIVE",
+      "adx": 38.87,
+      "rsi": 39.55,
+      "atr_pct": 0.64,
+      "slope_pct": -0.105,
+      "confidence": 0.62,
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.10%): attiva difesa capitale.",
+      "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
-      "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
+      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "XRP/EUR": {
-      "price_eur": 0.8596,
+      "price_eur": 0.8571,
       "regime": "RANGE_ACCUMULATION",
-      "adx": 35.57,
-      "rsi": 46.39,
-      "atr_pct": 0.58,
-      "slope_pct": -0.049,
+      "adx": 34.8,
+      "rsi": 42.78,
+      "atr_pct": 0.54,
+      "slope_pct": -0.056,
       "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=35.6, RSI=46.4): ideale per Mean-Reversion selettiva.",
+      "rationale": "Mercato laterale/accumulazione (ADX=34.8, RSI=42.8): ideale per Mean-Reversion selettiva.",
       "selected_strategy": "mean_reversion_bb",
       "signal": "HOLD",
       "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
@@ -2361,6 +2361,15 @@ window.BOT_DASHBOARD_DATA = {
       "trading_cash_eur": 38.389,
       "invested_eur": 0,
       "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2026-11-29T01:00:36.347353+00:00",
+      "total_equity_eur": 38.389,
+      "user_equity_eur": 38.389,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 38.389,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
     }
   ]
 };
