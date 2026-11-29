@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -1.611,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 236,
+  "cycle_count": 237,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "RANGE_ACCUMULATION",
   "last_selected_strategy": "donchian_breakout (BTC/EUR)",
-  "last_run_at": "2026-11-29T20:48:43.130460+00:00",
+  "last_run_at": "2026-11-29T21:45:15.849938+00:00",
   "last_optimized_at": "2026-11-29T19:52:59.599205+00:00",
   "positions": {
     "BTC/EUR": {
@@ -2220,6 +2220,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 21.0862,
       "invested_eur": 17.2148,
+      "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2026-11-29T21:45:15.849938+00:00",
+      "total_equity_eur": 38.2354,
+      "user_equity_eur": 38.2354,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 21.0862,
+      "invested_eur": 17.1492,
       "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
