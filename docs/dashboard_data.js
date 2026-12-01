@@ -3,31 +3,31 @@ window.BOT_DASHBOARD_DATA = {
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-12-01T09:36:18.408380+00:00",
-  "last_optimized_at": "2026-11-30T21:55:02.601870+00:00",
-  "cycle_count": 258,
+  "last_run_at": "2026-12-01T12:08:41.467385+00:00",
+  "last_optimized_at": "2026-12-01T12:08:41.467385+00:00",
+  "cycle_count": 259,
   "summary": {
     "initial_capital_eur": 40.0,
-    "total_ecosystem_eur": 37.94,
-    "user_equity_eur": 37.94,
+    "total_ecosystem_eur": 37.97,
+    "user_equity_eur": 37.97,
     "trading_cash_eur": 20.87,
-    "invested_eur": 17.07,
+    "invested_eur": 17.11,
     "bot_vault_eur": 0.0,
     "bot_share_pct": 10.0,
     "high_water_mark_pnl_eur": 0.0,
-    "user_roi_pct": -5.16,
-    "total_roi_pct": -5.16,
+    "user_roi_pct": -5.07,
+    "total_roi_pct": -5.07,
     "win_rate_pct": 0.0,
     "profit_factor": 0.0,
     "total_trades": 4,
-    "current_drawdown_pct": 5.16,
+    "current_drawdown_pct": 5.07,
     "current_tier": 1,
     "current_tier_name": "Seed Explorer",
-    "last_regime_summary": "BULL_TREND",
+    "last_regime_summary": "RANGE_ACCUMULATION",
     "last_selected_strategy": "donchian_breakout (XRP/EUR)"
   },
   "self_improvement": {
-    "generation": 43,
+    "generation": 44,
     "grid_combinations_used": 12,
     "tiers": [
       {
@@ -56,10 +56,10 @@ window.BOT_DASHBOARD_DATA = {
       }
     ],
     "recent_notes": [
+      "XRP/EUR: miglior strategia evoluta = donchian_breakout (WF score +0.08)",
       "BTC/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.30)",
       "ETH/EUR: miglior strategia evoluta = trend_pullback (WF score +0.45)",
-      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.48)",
-      "XRP/EUR: miglior strategia evoluta = donchian_breakout (WF score +0.08)"
+      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.48)"
     ],
     "assets_genome": {
       "BTC/EUR": {
@@ -74,12 +74,12 @@ window.BOT_DASHBOARD_DATA = {
               "tp_atr_mult": 3.2,
               "trail_atr_mult": 2.0
             },
-            "walk_forward_score": -0.8155,
+            "walk_forward_score": -0.2997,
             "metrics": {
               "in_sample_return_pct": -1.04,
-              "out_of_sample_return_pct": -1.022,
-              "profit_factor": 0.01,
-              "sample_trades": 3
+              "out_of_sample_return_pct": 0.018,
+              "profit_factor": 1.2,
+              "sample_trades": 2
             }
           },
           "donchian_breakout": {
@@ -110,10 +110,10 @@ window.BOT_DASHBOARD_DATA = {
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -5.712,
+              "in_sample_return_pct": -4.418,
               "out_of_sample_return_pct": -0.835,
-              "profit_factor": 0.14,
-              "sample_trades": 9
+              "profit_factor": 0.16,
+              "sample_trades": 8
             }
           }
         }
@@ -164,12 +164,12 @@ window.BOT_DASHBOARD_DATA = {
               "tp_atr_mult": 3.2,
               "trail_atr_mult": 1.6
             },
-            "walk_forward_score": -1.0,
+            "walk_forward_score": -0.9675,
             "metrics": {
-              "in_sample_return_pct": -3.175,
+              "in_sample_return_pct": -1.501,
               "out_of_sample_return_pct": -0.991,
-              "profit_factor": 0.08,
-              "sample_trades": 5
+              "profit_factor": 0.09,
+              "sample_trades": 4
             }
           }
         }
@@ -179,19 +179,19 @@ window.BOT_DASHBOARD_DATA = {
           "trend_pullback": {
             "params": {
               "fast_ema": 15,
-              "slow_ema": 89,
+              "slow_ema": 75,
               "rsi_low": 38.0,
               "rsi_high": 58.0,
-              "stop_atr_mult": 1.9,
-              "tp_atr_mult": 3.8,
+              "stop_atr_mult": 1.6,
+              "tp_atr_mult": 4.5,
               "trail_atr_mult": 2.0
             },
-            "walk_forward_score": -1.0,
+            "walk_forward_score": -0.9918,
             "metrics": {
-              "in_sample_return_pct": -2.618,
-              "out_of_sample_return_pct": -2.331,
-              "profit_factor": 0.06,
-              "sample_trades": 5
+              "in_sample_return_pct": -0.901,
+              "out_of_sample_return_pct": -1.039,
+              "profit_factor": 0.57,
+              "sample_trades": 8
             }
           },
           "donchian_breakout": {
@@ -222,10 +222,10 @@ window.BOT_DASHBOARD_DATA = {
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -2.381,
+              "in_sample_return_pct": -2.524,
               "out_of_sample_return_pct": -1.28,
-              "profit_factor": 0.08,
-              "sample_trades": 5
+              "profit_factor": 0.06,
+              "sample_trades": 4
             }
           }
         }
@@ -245,9 +245,9 @@ window.BOT_DASHBOARD_DATA = {
             "walk_forward_score": -1.0,
             "metrics": {
               "in_sample_return_pct": -2.359,
-              "out_of_sample_return_pct": -2.531,
-              "profit_factor": 0.38,
-              "sample_trades": 11
+              "out_of_sample_return_pct": -1.287,
+              "profit_factor": 0.48,
+              "sample_trades": 10
             }
           },
           "donchian_breakout": {
@@ -290,50 +290,50 @@ window.BOT_DASHBOARD_DATA = {
   },
   "market_overview": {
     "XRP/EUR": {
-      "price_eur": 0.873,
+      "price_eur": 0.8748,
       "regime": "BULL_TREND",
-      "adx": 21.55,
-      "rsi": 59.96,
+      "adx": 24.2,
+      "rsi": 58.96,
       "atr_pct": 0.79,
-      "slope_pct": 0.153,
-      "confidence": 0.59,
-      "rationale": "Trend rialzista confermato (Prezzo > EMA150, ADX=21.6, slope=+0.15%)."
+      "slope_pct": 0.199,
+      "confidence": 0.64,
+      "rationale": "Trend rialzista confermato (Prezzo > EMA150, ADX=24.2, slope=+0.20%)."
     },
     "BTC/EUR": {
-      "price_eur": 55728.7,
+      "price_eur": 56014.1,
       "regime": "RANGE_ACCUMULATION",
-      "adx": 20.99,
-      "rsi": 66.01,
-      "atr_pct": 0.83,
-      "slope_pct": 0.103,
+      "adx": 24.03,
+      "rsi": 68.37,
+      "atr_pct": 0.79,
+      "slope_pct": 0.183,
       "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=21.0, RSI=66.0): ideale per Mean-Reversion selettiva.",
+      "rationale": "Mercato laterale/accumulazione (ADX=24.0, RSI=68.4): ideale per Mean-Reversion selettiva.",
       "selected_strategy": "mean_reversion_bb",
       "signal": "HOLD",
       "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
     },
     "ETH/EUR": {
-      "price_eur": 1558.54,
+      "price_eur": 1564.06,
       "regime": "RANGE_ACCUMULATION",
-      "adx": 21.83,
-      "rsi": 65.08,
-      "atr_pct": 0.95,
-      "slope_pct": 0.174,
+      "adx": 23.72,
+      "rsi": 66.61,
+      "atr_pct": 0.9,
+      "slope_pct": 0.244,
       "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=21.8, RSI=65.1): ideale per Mean-Reversion selettiva.",
+      "rationale": "Mercato laterale/accumulazione (ADX=23.7, RSI=66.6): ideale per Mean-Reversion selettiva.",
       "selected_strategy": "mean_reversion_bb",
       "signal": "HOLD",
       "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
     },
     "SOL/EUR": {
-      "price_eur": 67.11,
+      "price_eur": 67.37,
       "regime": "BULL_TREND",
-      "adx": 25.65,
-      "rsi": 60.49,
-      "atr_pct": 0.9,
-      "slope_pct": 0.346,
-      "confidence": 0.68,
-      "rationale": "Trend rialzista confermato (Prezzo > EMA150, ADX=25.7, slope=+0.35%).",
+      "adx": 28.26,
+      "rsi": 62.34,
+      "atr_pct": 0.85,
+      "slope_pct": 0.374,
+      "confidence": 0.73,
+      "rationale": "Trend rialzista confermato (Prezzo > EMA150, ADX=28.3, slope=+0.37%).",
       "selected_strategy": "trend_pullback",
       "signal": "HOLD",
       "signal_rationale": "In attesa di setup ad aspettativa positiva (trend_pullback)."
@@ -345,13 +345,13 @@ window.BOT_DASHBOARD_DATA = {
       "strategy": "donchian_breakout",
       "regime": "RANGE_ACCUMULATION",
       "entry_price": 0.87423,
-      "current_price": 0.87302,
+      "current_price": 0.87484,
       "quantity": 19.553505,
-      "market_value_eur": 17.07,
+      "market_value_eur": 17.11,
       "stop_loss": 0.85959,
       "take_profit": 0.90351,
-      "unrealized_pnl_eur": -0.051,
-      "unrealized_pnl_pct": -0.3,
+      "unrealized_pnl_eur": -0.015,
+      "unrealized_pnl_pct": -0.09,
       "opened_at": "2026-12-01T03:56:45.028494+00:00"
     }
   ],
@@ -2760,6 +2760,15 @@ window.BOT_DASHBOARD_DATA = {
       "trading_cash_eur": 20.8655,
       "invested_eur": 17.0706,
       "regime_summary": "BULL_TREND"
+    },
+    {
+      "timestamp": "2026-12-01T12:08:41.467385+00:00",
+      "total_equity_eur": 37.9717,
+      "user_equity_eur": 37.9717,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 20.8655,
+      "invested_eur": 17.1062,
+      "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
 };
