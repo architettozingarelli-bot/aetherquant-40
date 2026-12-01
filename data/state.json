@@ -2,20 +2,36 @@
   "mode": "paper",
   "exchange_used": "kraken",
   "initial_capital_eur": 40.0,
-  "trading_cash_eur": 37.9871,
+  "trading_cash_eur": 20.8655,
   "bot_vault_eur": 0.0,
   "cumulative_realized_net_pnl_eur": -2.0129,
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -2.0129,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 255,
+  "cycle_count": 256,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "RANGE_ACCUMULATION",
-  "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)",
-  "last_run_at": "2026-12-01T01:34:15.309274+00:00",
+  "last_selected_strategy": "donchian_breakout (XRP/EUR)",
+  "last_run_at": "2026-12-01T03:56:45.028494+00:00",
   "last_optimized_at": "2026-11-30T21:55:02.601870+00:00",
-  "positions": {},
+  "positions": {
+    "XRP/EUR": {
+      "symbol": "XRP/EUR",
+      "strategy": "donchian_breakout",
+      "regime_at_entry": "RANGE_ACCUMULATION",
+      "entry_price": 0.874227,
+      "quantity": 19.55350504,
+      "cost_eur": 17.0942,
+      "entry_fee_eur": 0.0274,
+      "stop_loss": 0.859585,
+      "take_profit": 0.903512,
+      "highest_price": 0.874227,
+      "trailing_atr_dist": 0.017896,
+      "opened_at": "2026-12-01T03:56:45.028494+00:00",
+      "order_id": "paper-buy-XRP/EUR"
+    }
+  },
   "trade_history": [
     {
       "trade_id": "d511013107",
@@ -2393,6 +2409,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 37.9871,
       "invested_eur": 0,
+      "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2026-12-01T03:56:45.028494+00:00",
+      "total_equity_eur": 37.9512,
+      "user_equity_eur": 37.9512,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 20.8655,
+      "invested_eur": 17.0857,
       "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
