@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -2.0129,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 269,
+  "cycle_count": 270,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "RANGE_ACCUMULATION",
   "last_selected_strategy": "donchian_breakout (XRP/EUR)",
-  "last_run_at": "2026-12-02T13:04:24.008437+00:00",
+  "last_run_at": "2026-12-02T15:20:01.377545+00:00",
   "last_optimized_at": "2026-12-02T01:55:10.418782+00:00",
   "positions": {
     "XRP/EUR": {
@@ -2535,6 +2535,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 20.8655,
       "invested_eur": 16.9157,
+      "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2026-12-02T15:20:01.377545+00:00",
+      "total_equity_eur": 37.8008,
+      "user_equity_eur": 37.8008,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 20.8655,
+      "invested_eur": 16.9353,
       "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
