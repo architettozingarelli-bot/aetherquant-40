@@ -1,6 +1,6 @@
 {
-  "generation": 53,
-  "updated_at": "2026-12-05T16:47:56.474119+00:00",
+  "generation": 54,
+  "updated_at": "2026-12-05T22:44:09.056556+00:00",
   "grid_combinations_used": 12,
   "assets": {
     "BTC/EUR": {
@@ -51,9 +51,9 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -3.646,
+            "in_sample_return_pct": -2.544,
             "out_of_sample_return_pct": -3.588,
-            "profit_factor": 0.15,
+            "profit_factor": 0.18,
             "sample_trades": 9
           }
         }
@@ -63,18 +63,18 @@
       "strategies": {
         "trend_pullback": {
           "params": {
-            "fast_ema": 21,
-            "slow_ema": 110,
+            "fast_ema": 28,
+            "slow_ema": 89,
             "rsi_low": 38.0,
             "rsi_high": 58.0,
             "stop_atr_mult": 2.2,
-            "tp_atr_mult": 3.8,
+            "tp_atr_mult": 3.2,
             "trail_atr_mult": 2.0
           },
-          "walk_forward_score": -0.7735,
+          "walk_forward_score": -0.7806,
           "metrics": {
             "in_sample_return_pct": 1.728,
-            "out_of_sample_return_pct": -2.242,
+            "out_of_sample_return_pct": -2.259,
             "profit_factor": 0.8,
             "sample_trades": 4
           }
@@ -107,10 +107,10 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -2.699,
-            "out_of_sample_return_pct": -3.264,
-            "profit_factor": 0.09,
-            "sample_trades": 6
+            "in_sample_return_pct": -2.585,
+            "out_of_sample_return_pct": -2.991,
+            "profit_factor": 0.15,
+            "sample_trades": 8
           }
         }
       }
@@ -154,19 +154,19 @@
         },
         "mean_reversion_bb": {
           "params": {
-            "bb_period": 20,
-            "bb_std": 1.85,
-            "rsi_oversold": 30.0,
+            "bb_period": 18,
+            "bb_std": 2.25,
+            "rsi_oversold": 35.0,
             "stop_atr_mult": 1.8,
-            "tp_atr_mult": 3.2,
+            "tp_atr_mult": 2.6,
             "trail_atr_mult": 1.6
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -3.771,
-            "out_of_sample_return_pct": -4.131,
-            "profit_factor": 0.13,
-            "sample_trades": 7
+            "in_sample_return_pct": -3.633,
+            "out_of_sample_return_pct": -3.698,
+            "profit_factor": 0.11,
+            "sample_trades": 10
           }
         }
       }
@@ -219,10 +219,10 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -1.392,
+            "in_sample_return_pct": -0.994,
             "out_of_sample_return_pct": -1.948,
-            "profit_factor": 0.17,
-            "sample_trades": 6
+            "profit_factor": 0.29,
+            "sample_trades": 7
           }
         }
       }
