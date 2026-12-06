@@ -1,6 +1,6 @@
 {
-  "generation": 55,
-  "updated_at": "2026-12-06T05:56:57.221600+00:00",
+  "generation": 56,
+  "updated_at": "2026-12-06T12:55:33.883153+00:00",
   "grid_combinations_used": 12,
   "assets": {
     "BTC/EUR": {
@@ -51,10 +51,10 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -2.544,
+            "in_sample_return_pct": -1.325,
             "out_of_sample_return_pct": -3.332,
-            "profit_factor": 0.22,
-            "sample_trades": 10
+            "profit_factor": 0.28,
+            "sample_trades": 9
           }
         }
       }
@@ -163,10 +163,10 @@
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -5.262,
+            "in_sample_return_pct": -3.867,
             "out_of_sample_return_pct": -1.485,
-            "profit_factor": 0.52,
-            "sample_trades": 14
+            "profit_factor": 0.53,
+            "sample_trades": 13
           }
         }
       }
@@ -217,12 +217,12 @@
             "tp_atr_mult": 2.6,
             "trail_atr_mult": 1.6
           },
-          "walk_forward_score": -1.0,
+          "walk_forward_score": -0.8252,
           "metrics": {
-            "in_sample_return_pct": -0.994,
+            "in_sample_return_pct": 0.437,
             "out_of_sample_return_pct": -1.948,
-            "profit_factor": 0.29,
-            "sample_trades": 7
+            "profit_factor": 0.96,
+            "sample_trades": 6
           }
         }
       }
