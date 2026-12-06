@@ -3,9 +3,9 @@ window.BOT_DASHBOARD_DATA = {
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-12-06T05:00:35.368767+00:00",
-  "last_optimized_at": "2026-12-05T22:44:01.211241+00:00",
-  "cycle_count": 324,
+  "last_run_at": "2026-12-06T05:56:49.410973+00:00",
+  "last_optimized_at": "2026-12-06T05:56:49.410973+00:00",
+  "cycle_count": 325,
   "summary": {
     "initial_capital_eur": 40.0,
     "total_ecosystem_eur": 37.5,
@@ -27,7 +27,7 @@ window.BOT_DASHBOARD_DATA = {
     "last_selected_strategy": "Scudo Liquidità EUR (Difesa)"
   },
   "self_improvement": {
-    "generation": 54,
+    "generation": 55,
     "grid_combinations_used": 12,
     "tiers": [
       {
@@ -56,9 +56,9 @@ window.BOT_DASHBOARD_DATA = {
       }
     ],
     "recent_notes": [
-      "BTC/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.35)",
-      "ETH/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.73)",
-      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.40)",
+      "BTC/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.59)",
+      "ETH/EUR: miglior strategia evoluta = trend_pullback (WF score -0.78)",
+      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.73)",
       "XRP/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.23)"
     ],
     "assets_genome": {
@@ -91,12 +91,12 @@ window.BOT_DASHBOARD_DATA = {
               "tp_atr_mult": 4.4,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.3512,
+            "walk_forward_score": -0.5867,
             "metrics": {
-              "in_sample_return_pct": 0.851,
+              "in_sample_return_pct": -0.069,
               "out_of_sample_return_pct": -0.912,
-              "profit_factor": 0.8,
-              "sample_trades": 2
+              "profit_factor": 0.37,
+              "sample_trades": 3
             }
           },
           "mean_reversion_bb": {
@@ -111,9 +111,9 @@ window.BOT_DASHBOARD_DATA = {
             "walk_forward_score": -1.0,
             "metrics": {
               "in_sample_return_pct": -2.544,
-              "out_of_sample_return_pct": -3.588,
-              "profit_factor": 0.18,
-              "sample_trades": 9
+              "out_of_sample_return_pct": -3.332,
+              "profit_factor": 0.22,
+              "sample_trades": 10
             }
           }
         }
@@ -147,12 +147,12 @@ window.BOT_DASHBOARD_DATA = {
               "tp_atr_mult": 3.6,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.7251,
+            "walk_forward_score": -0.8879,
             "metrics": {
-              "in_sample_return_pct": 1.387,
+              "in_sample_return_pct": 0.509,
               "out_of_sample_return_pct": -1.92,
-              "profit_factor": 0.8,
-              "sample_trades": 4
+              "profit_factor": 0.64,
+              "sample_trades": 5
             }
           },
           "mean_reversion_bb": {
@@ -197,35 +197,35 @@ window.BOT_DASHBOARD_DATA = {
           "donchian_breakout": {
             "params": {
               "channel_period": 16,
-              "vol_mult": 1.3,
+              "vol_mult": 1.0,
               "rsi_max": 74.0,
-              "stop_atr_mult": 1.8,
-              "tp_atr_mult": 3.6,
+              "stop_atr_mult": 2.2,
+              "tp_atr_mult": 5.2,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.3988,
+            "walk_forward_score": -0.7287,
             "metrics": {
-              "in_sample_return_pct": 0.018,
-              "out_of_sample_return_pct": -0.846,
-              "profit_factor": 0.87,
-              "sample_trades": 3
+              "in_sample_return_pct": -0.678,
+              "out_of_sample_return_pct": -1.017,
+              "profit_factor": 0.22,
+              "sample_trades": 4
             }
           },
           "mean_reversion_bb": {
             "params": {
               "bb_period": 18,
-              "bb_std": 2.25,
-              "rsi_oversold": 35.0,
+              "bb_std": 1.85,
+              "rsi_oversold": 39.0,
               "stop_atr_mult": 1.8,
               "tp_atr_mult": 2.6,
               "trail_atr_mult": 1.6
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -3.633,
-              "out_of_sample_return_pct": -3.698,
-              "profit_factor": 0.11,
-              "sample_trades": 10
+              "in_sample_return_pct": -5.262,
+              "out_of_sample_return_pct": -1.485,
+              "profit_factor": 0.52,
+              "sample_trades": 14
             }
           }
         }
@@ -234,19 +234,19 @@ window.BOT_DASHBOARD_DATA = {
         "strategies": {
           "trend_pullback": {
             "params": {
-              "fast_ema": 15,
+              "fast_ema": 28,
               "slow_ema": 75,
               "rsi_low": 38.0,
               "rsi_high": 58.0,
               "stop_atr_mult": 1.6,
-              "tp_atr_mult": 4.5,
+              "tp_atr_mult": 3.8,
               "trail_atr_mult": 2.0
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -0.68,
-              "out_of_sample_return_pct": -2.204,
-              "profit_factor": 0.32,
+              "in_sample_return_pct": -0.165,
+              "out_of_sample_return_pct": -2.284,
+              "profit_factor": 0.39,
               "sample_trades": 9
             }
           },
@@ -436,15 +436,6 @@ window.BOT_DASHBOARD_DATA = {
     }
   ],
   "equity_curve": [
-    {
-      "timestamp": "2026-11-19T18:56:50.607876+00:00",
-      "total_equity_eur": 40.0,
-      "user_equity_eur": 40.0,
-      "bot_vault_eur": 0.0,
-      "trading_cash_eur": 40.0,
-      "invested_eur": 0,
-      "regime_summary": "BEAR_DEFENSIVE"
-    },
     {
       "timestamp": "2026-11-19T19:59:31.635927+00:00",
       "total_equity_eur": 40.0,
@@ -3129,6 +3120,15 @@ window.BOT_DASHBOARD_DATA = {
     },
     {
       "timestamp": "2026-12-06T05:00:35.368767+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-06T05:56:49.410973+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,
