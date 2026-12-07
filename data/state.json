@@ -8,13 +8,13 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -2.5011,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 342,
+  "cycle_count": 343,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "BEAR_DEFENSIVE",
   "last_selected_strategy": "Scudo Liquidità EUR (Difesa)",
-  "last_run_at": "2026-12-06T23:42:31.465228+00:00",
-  "last_optimized_at": "2026-12-06T18:48:25.017754+00:00",
+  "last_run_at": "2026-12-07T01:04:25.073975+00:00",
+  "last_optimized_at": "2026-12-07T01:04:25.073975+00:00",
   "positions": {},
   "trade_history": [
     {
@@ -3189,6 +3189,15 @@
     },
     {
       "timestamp": "2026-12-06T23:42:31.465228+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-07T01:04:25.073975+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,

@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-12-06T23:42:31.465228+00:00",
-  "last_optimized_at": "2026-12-06T18:48:25.017754+00:00",
-  "cycle_count": 342,
+  "last_run_at": "2026-12-07T01:04:25.073975+00:00",
+  "last_optimized_at": "2026-12-07T01:04:25.073975+00:00",
+  "cycle_count": 343,
   "summary": {
     "initial_capital_eur": 40.0,
     "total_ecosystem_eur": 37.5,
@@ -27,7 +27,7 @@
     "last_selected_strategy": "Scudo Liquidità EUR (Difesa)"
   },
   "self_improvement": {
-    "generation": 57,
+    "generation": 58,
     "grid_combinations_used": 12,
     "tiers": [
       {
@@ -56,9 +56,9 @@
       }
     ],
     "recent_notes": [
-      "BTC/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.59)",
-      "ETH/EUR: miglior strategia evoluta = trend_pullback (WF score -0.78)",
-      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.72)",
+      "BTC/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.25)",
+      "ETH/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.54)",
+      "SOL/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.21)",
       "XRP/EUR: miglior strategia evoluta = donchian_breakout (WF score -0.23)"
     ],
     "assets_genome": {
@@ -76,9 +76,9 @@
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -0.936,
+              "in_sample_return_pct": -1.022,
               "out_of_sample_return_pct": -1.559,
-              "profit_factor": 0.04,
+              "profit_factor": 0.01,
               "sample_trades": 4
             }
           },
@@ -91,12 +91,12 @@
               "tp_atr_mult": 4.4,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.5867,
+            "walk_forward_score": -0.2452,
             "metrics": {
               "in_sample_return_pct": -0.069,
-              "out_of_sample_return_pct": -0.912,
-              "profit_factor": 0.37,
-              "sample_trades": 3
+              "out_of_sample_return_pct": 0.0,
+              "profit_factor": 0.97,
+              "sample_trades": 2
             }
           },
           "mean_reversion_bb": {
@@ -147,12 +147,12 @@
               "tp_atr_mult": 3.6,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.8879,
+            "walk_forward_score": -0.5366,
             "metrics": {
               "in_sample_return_pct": 0.509,
-              "out_of_sample_return_pct": -1.92,
+              "out_of_sample_return_pct": -1.063,
               "profit_factor": 0.64,
-              "sample_trades": 5
+              "sample_trades": 4
             }
           },
           "mean_reversion_bb": {
@@ -203,12 +203,12 @@
               "tp_atr_mult": 5.2,
               "trail_atr_mult": 2.2
             },
-            "walk_forward_score": -0.7211,
+            "walk_forward_score": -0.2067,
             "metrics": {
               "in_sample_return_pct": -0.678,
-              "out_of_sample_return_pct": -0.982,
-              "profit_factor": 0.22,
-              "sample_trades": 4
+              "out_of_sample_return_pct": 0.111,
+              "profit_factor": 1.36,
+              "sample_trades": 3
             }
           },
           "mean_reversion_bb": {
@@ -234,19 +234,19 @@
         "strategies": {
           "trend_pullback": {
             "params": {
-              "fast_ema": 28,
-              "slow_ema": 75,
+              "fast_ema": 15,
+              "slow_ema": 89,
               "rsi_low": 38.0,
               "rsi_high": 58.0,
-              "stop_atr_mult": 1.6,
+              "stop_atr_mult": 1.9,
               "tp_atr_mult": 3.8,
               "trail_atr_mult": 2.0
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -0.165,
-              "out_of_sample_return_pct": -2.284,
-              "profit_factor": 0.39,
+              "in_sample_return_pct": -0.625,
+              "out_of_sample_return_pct": -2.513,
+              "profit_factor": 0.34,
               "sample_trades": 9
             }
           },
@@ -290,25 +290,25 @@
   },
   "market_overview": {
     "BTC/EUR": {
-      "price_eur": 42330.0,
+      "price_eur": 42671.4,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 28.57,
-      "rsi": 52.13,
-      "atr_pct": 1.92,
-      "slope_pct": -1.058,
+      "adx": 25.78,
+      "rsi": 54.53,
+      "atr_pct": 1.84,
+      "slope_pct": -1.034,
       "confidence": 0.76,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-1.06%): attiva difesa capitale.",
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-1.03%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "ETH/EUR": {
-      "price_eur": 1319.25,
+      "price_eur": 1320.85,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 33.77,
-      "rsi": 53.11,
-      "atr_pct": 1.72,
-      "slope_pct": -0.564,
+      "adx": 31.96,
+      "rsi": 53.4,
+      "atr_pct": 1.61,
+      "slope_pct": -0.557,
       "confidence": 0.68,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.56%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
@@ -316,25 +316,25 @@
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "SOL/EUR": {
-      "price_eur": 55.98,
+      "price_eur": 56.11,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 34.51,
-      "rsi": 51.58,
-      "atr_pct": 1.84,
-      "slope_pct": -0.46,
+      "adx": 32.12,
+      "rsi": 51.96,
+      "atr_pct": 1.76,
+      "slope_pct": -0.474,
       "confidence": 0.67,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.46%): attiva difesa capitale.",
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.47%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "XRP/EUR": {
-      "price_eur": 0.707,
+      "price_eur": 0.7097,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 24.25,
-      "rsi": 51.74,
-      "atr_pct": 1.68,
-      "slope_pct": -0.755,
+      "adx": 22.63,
+      "rsi": 52.98,
+      "atr_pct": 1.57,
+      "slope_pct": -0.759,
       "confidence": 0.71,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.76%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
@@ -436,15 +436,6 @@
     }
   ],
   "equity_curve": [
-    {
-      "timestamp": "2026-11-20T15:54:52.321728+00:00",
-      "total_equity_eur": 40.0,
-      "user_equity_eur": 40.0,
-      "bot_vault_eur": 0.0,
-      "trading_cash_eur": 40.0,
-      "invested_eur": 0,
-      "regime_summary": "BEAR_DEFENSIVE"
-    },
     {
       "timestamp": "2026-11-20T16:56:04.076006+00:00",
       "total_equity_eur": 40.0,
@@ -3129,6 +3120,15 @@
     },
     {
       "timestamp": "2026-12-06T23:42:31.465228+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-07T01:04:25.073975+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,
