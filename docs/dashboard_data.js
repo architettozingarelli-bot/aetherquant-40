@@ -3,9 +3,9 @@ window.BOT_DASHBOARD_DATA = {
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-12-08T13:14:37.611035+00:00",
+  "last_run_at": "2026-12-08T15:00:11.536126+00:00",
   "last_optimized_at": "2026-12-08T12:00:08.569044+00:00",
-  "cycle_count": 368,
+  "cycle_count": 369,
   "summary": {
     "initial_capital_eur": 40.0,
     "total_ecosystem_eur": 37.5,
@@ -290,12 +290,12 @@ window.BOT_DASHBOARD_DATA = {
   },
   "market_overview": {
     "BTC/EUR": {
-      "price_eur": 43918.0,
+      "price_eur": 43041.5,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 14.84,
-      "rsi": 55.34,
-      "atr_pct": 1.2,
-      "slope_pct": -0.484,
+      "adx": 14.18,
+      "rsi": 41.12,
+      "atr_pct": 1.28,
+      "slope_pct": -0.482,
       "confidence": 0.67,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.48%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
@@ -303,24 +303,24 @@ window.BOT_DASHBOARD_DATA = {
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "ETH/EUR": {
-      "price_eur": 1337.54,
+      "price_eur": 1306.31,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 10.78,
-      "rsi": 51.44,
-      "atr_pct": 1.1,
-      "slope_pct": -0.368,
+      "adx": 11.31,
+      "rsi": 36.84,
+      "atr_pct": 1.21,
+      "slope_pct": -0.382,
       "confidence": 0.66,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.37%): attiva difesa capitale.",
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.38%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "SOL/EUR": {
-      "price_eur": 55.26,
+      "price_eur": 54.32,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 11.38,
-      "rsi": 49.17,
-      "atr_pct": 1.16,
+      "adx": 11.2,
+      "rsi": 38.49,
+      "atr_pct": 1.22,
       "slope_pct": -0.573,
       "confidence": 0.69,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.57%): attiva difesa capitale.",
@@ -329,14 +329,14 @@ window.BOT_DASHBOARD_DATA = {
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
     "XRP/EUR": {
-      "price_eur": 0.7377,
+      "price_eur": 0.7259,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 21.16,
-      "rsi": 61.11,
-      "atr_pct": 1.04,
-      "slope_pct": -0.265,
+      "adx": 20.82,
+      "rsi": 47.09,
+      "atr_pct": 1.12,
+      "slope_pct": -0.254,
       "confidence": 0.64,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.27%): attiva difesa capitale.",
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.25%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
@@ -436,15 +436,6 @@ window.BOT_DASHBOARD_DATA = {
     }
   ],
   "equity_curve": [
-    {
-      "timestamp": "2026-11-21T19:45:15.062997+00:00",
-      "total_equity_eur": 40.0,
-      "user_equity_eur": 40.0,
-      "bot_vault_eur": 0.0,
-      "trading_cash_eur": 40.0,
-      "invested_eur": 0,
-      "regime_summary": "BEAR_DEFENSIVE"
-    },
     {
       "timestamp": "2026-11-21T20:39:01.693798+00:00",
       "total_equity_eur": 40.0,
@@ -3129,6 +3120,15 @@ window.BOT_DASHBOARD_DATA = {
     },
     {
       "timestamp": "2026-12-08T13:14:37.611035+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-08T15:00:11.536126+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,
