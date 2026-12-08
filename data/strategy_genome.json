@@ -1,6 +1,6 @@
 {
-  "generation": 62,
-  "updated_at": "2026-12-08T12:00:17.828964+00:00",
+  "generation": 63,
+  "updated_at": "2026-12-08T20:04:03.627663+00:00",
   "grid_combinations_used": 12,
   "assets": {
     "BTC/EUR": {
@@ -130,7 +130,7 @@
           "walk_forward_score": -1.0,
           "metrics": {
             "in_sample_return_pct": -2.006,
-            "out_of_sample_return_pct": -2.029,
+            "out_of_sample_return_pct": -2.085,
             "profit_factor": 0.13,
             "sample_trades": 6
           }
@@ -176,19 +176,19 @@
         "trend_pullback": {
           "params": {
             "fast_ema": 15,
-            "slow_ema": 75,
+            "slow_ema": 110,
             "rsi_low": 38.0,
             "rsi_high": 58.0,
             "stop_atr_mult": 1.6,
-            "tp_atr_mult": 4.5,
+            "tp_atr_mult": 3.8,
             "trail_atr_mult": 2.0
           },
           "walk_forward_score": -1.0,
           "metrics": {
-            "in_sample_return_pct": -1.501,
-            "out_of_sample_return_pct": -1.469,
-            "profit_factor": 0.24,
-            "sample_trades": 9
+            "in_sample_return_pct": -2.531,
+            "out_of_sample_return_pct": -2.185,
+            "profit_factor": 0.14,
+            "sample_trades": 8
           }
         },
         "donchian_breakout": {

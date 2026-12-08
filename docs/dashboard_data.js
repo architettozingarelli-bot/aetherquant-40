@@ -3,9 +3,9 @@ window.BOT_DASHBOARD_DATA = {
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2026-12-08T18:58:06.859103+00:00",
-  "last_optimized_at": "2026-12-08T12:00:08.569044+00:00",
-  "cycle_count": 372,
+  "last_run_at": "2026-12-08T20:03:55.170941+00:00",
+  "last_optimized_at": "2026-12-08T20:03:55.170941+00:00",
+  "cycle_count": 373,
   "summary": {
     "initial_capital_eur": 40.0,
     "total_ecosystem_eur": 37.5,
@@ -27,7 +27,7 @@ window.BOT_DASHBOARD_DATA = {
     "last_selected_strategy": "Scudo Liquidità EUR (Difesa)"
   },
   "self_improvement": {
-    "generation": 62,
+    "generation": 63,
     "grid_combinations_used": 12,
     "tiers": [
       {
@@ -189,7 +189,7 @@ window.BOT_DASHBOARD_DATA = {
             "walk_forward_score": -1.0,
             "metrics": {
               "in_sample_return_pct": -2.006,
-              "out_of_sample_return_pct": -2.029,
+              "out_of_sample_return_pct": -2.085,
               "profit_factor": 0.13,
               "sample_trades": 6
             }
@@ -235,19 +235,19 @@ window.BOT_DASHBOARD_DATA = {
           "trend_pullback": {
             "params": {
               "fast_ema": 15,
-              "slow_ema": 75,
+              "slow_ema": 110,
               "rsi_low": 38.0,
               "rsi_high": 58.0,
               "stop_atr_mult": 1.6,
-              "tp_atr_mult": 4.5,
+              "tp_atr_mult": 3.8,
               "trail_atr_mult": 2.0
             },
             "walk_forward_score": -1.0,
             "metrics": {
-              "in_sample_return_pct": -1.501,
-              "out_of_sample_return_pct": -1.469,
-              "profit_factor": 0.24,
-              "sample_trades": 9
+              "in_sample_return_pct": -2.531,
+              "out_of_sample_return_pct": -2.185,
+              "profit_factor": 0.14,
+              "sample_trades": 8
             }
           },
           "donchian_breakout": {
@@ -290,53 +290,53 @@ window.BOT_DASHBOARD_DATA = {
   },
   "market_overview": {
     "BTC/EUR": {
-      "price_eur": 43160.0,
+      "price_eur": 43892.7,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 13.3,
-      "rsi": 45.86,
-      "atr_pct": 1.29,
-      "slope_pct": -0.558,
+      "adx": 13.41,
+      "rsi": 55.4,
+      "atr_pct": 1.3,
+      "slope_pct": -0.541,
+      "confidence": 0.68,
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.54%): attiva difesa capitale.",
+      "selected_strategy": "capital_shield_eur",
+      "signal": "HOLD",
+      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
+    },
+    "ETH/EUR": {
+      "price_eur": 1319.89,
+      "regime": "BEAR_DEFENSIVE",
+      "adx": 12.23,
+      "rsi": 46.91,
+      "atr_pct": 1.16,
+      "slope_pct": -0.461,
+      "confidence": 0.67,
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.46%): attiva difesa capitale.",
+      "selected_strategy": "capital_shield_eur",
+      "signal": "HOLD",
+      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
+    },
+    "SOL/EUR": {
+      "price_eur": 55.26,
+      "regime": "BEAR_DEFENSIVE",
+      "adx": 12.81,
+      "rsi": 51.01,
+      "atr_pct": 1.28,
+      "slope_pct": -0.561,
       "confidence": 0.68,
       "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.56%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     },
-    "ETH/EUR": {
-      "price_eur": 1313.4,
-      "regime": "BEAR_DEFENSIVE",
-      "adx": 14.04,
-      "rsi": 43.54,
-      "atr_pct": 1.18,
-      "slope_pct": -0.45,
-      "confidence": 0.67,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.45%): attiva difesa capitale.",
-      "selected_strategy": "capital_shield_eur",
-      "signal": "HOLD",
-      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
-    },
-    "SOL/EUR": {
-      "price_eur": 55.3,
-      "regime": "BEAR_DEFENSIVE",
-      "adx": 11.57,
-      "rsi": 52.22,
-      "atr_pct": 1.24,
-      "slope_pct": -0.586,
-      "confidence": 0.69,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.59%): attiva difesa capitale.",
-      "selected_strategy": "capital_shield_eur",
-      "signal": "HOLD",
-      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
-    },
     "XRP/EUR": {
-      "price_eur": 0.7321,
+      "price_eur": 0.732,
       "regime": "BEAR_DEFENSIVE",
-      "adx": 18.0,
-      "rsi": 53.53,
-      "atr_pct": 1.13,
-      "slope_pct": -0.275,
+      "adx": 18.39,
+      "rsi": 52.98,
+      "atr_pct": 1.12,
+      "slope_pct": -0.263,
       "confidence": 0.64,
-      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.28%): attiva difesa capitale.",
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.26%): attiva difesa capitale.",
       "selected_strategy": "capital_shield_eur",
       "signal": "HOLD",
       "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
@@ -436,15 +436,6 @@ window.BOT_DASHBOARD_DATA = {
     }
   ],
   "equity_curve": [
-    {
-      "timestamp": "2026-11-21T23:36:24.954636+00:00",
-      "total_equity_eur": 40.0,
-      "user_equity_eur": 40.0,
-      "bot_vault_eur": 0.0,
-      "trading_cash_eur": 40.0,
-      "invested_eur": 0,
-      "regime_summary": "BEAR_DEFENSIVE"
-    },
     {
       "timestamp": "2026-11-22T00:58:08.340983+00:00",
       "total_equity_eur": 40.0,
@@ -3129,6 +3120,15 @@ window.BOT_DASHBOARD_DATA = {
     },
     {
       "timestamp": "2026-12-08T18:58:06.859103+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-08T20:03:55.170941+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,
