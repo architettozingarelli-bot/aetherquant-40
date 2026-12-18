@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -2.5011,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 406,
+  "cycle_count": 407,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "RANGE_ACCUMULATION",
   "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)",
-  "last_run_at": "2026-12-18T18:44:20.050482+00:00",
+  "last_run_at": "2026-12-18T22:41:22.408413+00:00",
   "last_optimized_at": "2026-12-18T00:25:27.212551+00:00",
   "positions": {},
   "trade_history": [
@@ -3765,6 +3765,15 @@
     },
     {
       "timestamp": "2026-12-18T18:44:20.050482+00:00",
+      "total_equity_eur": 37.4989,
+      "user_equity_eur": 37.4989,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.4989,
+      "invested_eur": 0,
+      "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2026-12-18T22:41:22.408413+00:00",
       "total_equity_eur": 37.4989,
       "user_equity_eur": 37.4989,
       "bot_vault_eur": 0.0,
