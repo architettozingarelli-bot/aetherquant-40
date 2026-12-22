@@ -2,36 +2,20 @@
   "mode": "paper",
   "exchange_used": "kraken",
   "initial_capital_eur": 40.0,
-  "trading_cash_eur": 20.457,
+  "trading_cash_eur": 36.8312,
   "bot_vault_eur": 0.0,
-  "cumulative_realized_net_pnl_eur": -2.7567,
+  "cumulative_realized_net_pnl_eur": -3.1688,
   "high_water_mark_pnl_eur": 0.0,
-  "cumulative_user_profit_eur": -2.7567,
+  "cumulative_user_profit_eur": -3.1688,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 421,
+  "cycle_count": 422,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "BEAR_DEFENSIVE",
-  "last_selected_strategy": "mean_reversion_bb (XRP/EUR)",
-  "last_run_at": "2026-12-22T00:20:02.508584+00:00",
+  "last_selected_strategy": "Scudo Liquidità EUR (Difesa)",
+  "last_run_at": "2026-12-22T07:28:00.561600+00:00",
   "last_optimized_at": "2026-12-22T00:20:02.508584+00:00",
-  "positions": {
-    "XRP/EUR": {
-      "symbol": "XRP/EUR",
-      "strategy": "mean_reversion_bb",
-      "regime_at_entry": "RANGE_ACCUMULATION",
-      "entry_price": 0.706193,
-      "quantity": 23.73218355,
-      "cost_eur": 16.7595,
-      "entry_fee_eur": 0.0268,
-      "stop_loss": 0.696177,
-      "take_profit": 0.727337,
-      "highest_price": 0.706193,
-      "trailing_atr_dist": 0.008903,
-      "opened_at": "2026-12-21T17:46:32.877229+00:00",
-      "order_id": "paper-buy-XRP/EUR"
-    }
-  },
+  "positions": {},
   "trade_history": [
     {
       "trade_id": "d511013107",
@@ -140,6 +124,24 @@
       "exit_reason": "TRAILING_PROFIT_LOCK",
       "opened_at": "2026-12-20T06:00:48.637781+00:00",
       "closed_at": "2026-12-21T01:03:35.833336+00:00"
+    },
+    {
+      "trade_id": "61695cdf1f",
+      "symbol": "XRP/EUR",
+      "strategy": "mean_reversion_bb",
+      "regime": "RANGE_ACCUMULATION",
+      "entry_price": 0.706193,
+      "exit_price": 0.691064,
+      "quantity": 23.73218355,
+      "gross_pnl_eur": -0.359,
+      "fees_eur": 0.053,
+      "net_pnl_eur": -0.4121,
+      "net_pnl_pct": -0.02459,
+      "bot_share_eur": 0.0,
+      "user_share_eur": -0.4121,
+      "exit_reason": "STOP_LOSS_PROTECTION",
+      "opened_at": "2026-12-21T17:46:32.877229+00:00",
+      "closed_at": "2026-12-22T07:28:00.561600+00:00"
     }
   ],
   "equity_curve": [
@@ -3939,6 +3941,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 20.457,
       "invested_eur": 16.7229,
+      "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-22T07:28:00.561600+00:00",
+      "total_equity_eur": 36.8312,
+      "user_equity_eur": 36.8312,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 36.8312,
+      "invested_eur": 0,
       "regime_summary": "BEAR_DEFENSIVE"
     }
   ]
