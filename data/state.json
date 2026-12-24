@@ -2,36 +2,20 @@
   "mode": "paper",
   "exchange_used": "kraken",
   "initial_capital_eur": 40.0,
-  "trading_cash_eur": 20.2307,
+  "trading_cash_eur": 37.0234,
   "bot_vault_eur": 0.0,
-  "cumulative_realized_net_pnl_eur": -3.1688,
+  "cumulative_realized_net_pnl_eur": -2.9766,
   "high_water_mark_pnl_eur": 0.0,
-  "cumulative_user_profit_eur": -3.1688,
+  "cumulative_user_profit_eur": -2.9766,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 431,
+  "cycle_count": 432,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
   "last_regime_summary": "BULL_TREND",
-  "last_selected_strategy": "donchian_breakout (ETH/EUR)",
-  "last_run_at": "2026-12-24T17:10:33.624437+00:00",
+  "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)",
+  "last_run_at": "2026-12-24T22:41:22.795030+00:00",
   "last_optimized_at": "2026-12-23T16:27:29.772261+00:00",
-  "positions": {
-    "ETH/EUR": {
-      "symbol": "ETH/EUR",
-      "strategy": "donchian_breakout",
-      "regime_at_entry": "BULL_TREND",
-      "entry_price": 1424.581935,
-      "quantity": 0.01163429,
-      "cost_eur": 16.574,
-      "entry_fee_eur": 0.0265,
-      "stop_loss": 1447.751582,
-      "take_profit": 1483.062983,
-      "highest_price": 1483.49,
-      "trailing_atr_dist": 35.738418,
-      "opened_at": "2026-12-22T21:21:14.385345+00:00",
-      "order_id": "paper-buy-ETH/EUR"
-    }
-  },
+  "positions": {},
   "trade_history": [
     {
       "trade_id": "d511013107",
@@ -158,6 +142,24 @@
       "exit_reason": "STOP_LOSS_PROTECTION",
       "opened_at": "2026-12-21T17:46:32.877229+00:00",
       "closed_at": "2026-12-22T07:28:00.561600+00:00"
+    },
+    {
+      "trade_id": "5c31e1eb44",
+      "symbol": "ETH/EUR",
+      "strategy": "donchian_breakout",
+      "regime": "BULL_TREND",
+      "entry_price": 1424.581935,
+      "exit_price": 1445.69679,
+      "quantity": 0.01163429,
+      "gross_pnl_eur": 0.2457,
+      "fees_eur": 0.0534,
+      "net_pnl_eur": 0.1922,
+      "net_pnl_pct": 0.0116,
+      "bot_share_eur": 0.0,
+      "user_share_eur": 0.1922,
+      "exit_reason": "TRAILING_PROFIT_LOCK",
+      "opened_at": "2026-12-22T21:21:14.385345+00:00",
+      "closed_at": "2026-12-24T22:41:22.795030+00:00"
     }
   ],
   "equity_curve": [
@@ -4047,6 +4049,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 20.2307,
       "invested_eur": 17.1777,
+      "regime_summary": "BULL_TREND"
+    },
+    {
+      "timestamp": "2026-12-24T22:41:22.795030+00:00",
+      "total_equity_eur": 37.0234,
+      "user_equity_eur": 37.0234,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 37.0234,
+      "invested_eur": 0,
       "regime_summary": "BULL_TREND"
     }
   ]
