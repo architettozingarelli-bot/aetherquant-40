@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -2.9766,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 442,
+  "cycle_count": 443,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
-  "last_regime_summary": "BULL_TREND",
+  "last_regime_summary": "RANGE_ACCUMULATION",
   "last_selected_strategy": "trend_pullback (XRP/EUR)",
-  "last_run_at": "2026-12-27T06:58:39.034253+00:00",
+  "last_run_at": "2026-12-27T14:22:04.504613+00:00",
   "last_optimized_at": "2026-12-26T16:11:11.293925+00:00",
   "positions": {
     "XRP/EUR": {
@@ -4165,6 +4165,15 @@
       "trading_cash_eur": 20.3362,
       "invested_eur": 16.5975,
       "regime_summary": "BULL_TREND"
+    },
+    {
+      "timestamp": "2026-12-27T14:22:04.504613+00:00",
+      "total_equity_eur": 36.8691,
+      "user_equity_eur": 36.8691,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 20.3362,
+      "invested_eur": 16.5329,
+      "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
 }
