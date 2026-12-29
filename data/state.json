@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -3.5476,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 447,
+  "cycle_count": 448,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
-  "last_regime_summary": "BEAR_DEFENSIVE",
-  "last_selected_strategy": "Scudo Liquidità EUR (Difesa)",
-  "last_run_at": "2026-12-28T16:09:19.090444+00:00",
+  "last_regime_summary": "BULL_TREND",
+  "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)",
+  "last_run_at": "2026-12-29T00:54:48.834289+00:00",
   "last_optimized_at": "2026-12-27T23:38:53.594845+00:00",
   "positions": {},
   "trade_history": [
@@ -4212,6 +4212,15 @@
       "trading_cash_eur": 36.4524,
       "invested_eur": 0,
       "regime_summary": "BEAR_DEFENSIVE"
+    },
+    {
+      "timestamp": "2026-12-29T00:54:48.834289+00:00",
+      "total_equity_eur": 36.4524,
+      "user_equity_eur": 36.4524,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 36.4524,
+      "invested_eur": 0,
+      "regime_summary": "BULL_TREND"
     }
   ]
 }
