@@ -8,12 +8,12 @@
   "high_water_mark_pnl_eur": 0.0,
   "cumulative_user_profit_eur": -3.6998,
   "peak_user_equity_eur": 40.0,
-  "cycle_count": 459,
+  "cycle_count": 460,
   "current_tier": 1,
   "current_tier_name": "Seed Explorer",
-  "last_regime_summary": "BULL_TREND",
+  "last_regime_summary": "RANGE_ACCUMULATION",
   "last_selected_strategy": "trend_pullback (BTC/EUR)",
-  "last_run_at": "2027-01-01T03:41:20.120019+00:00",
+  "last_run_at": "2027-01-01T12:29:03.896133+00:00",
   "last_optimized_at": "2026-12-31T16:13:50.488869+00:00",
   "positions": {
     "BTC/EUR": {
@@ -26,7 +26,7 @@
       "entry_fee_eur": 0.0261,
       "stop_loss": 45992.284263,
       "take_profit": 48477.254454,
-      "highest_price": 46903.44,
+      "highest_price": 47147.9,
       "trailing_atr_dist": 828.323397,
       "opened_at": "2026-12-31T22:35:10.341565+00:00",
       "order_id": "paper-buy-BTC/EUR"
@@ -4354,6 +4354,15 @@
       "trading_cash_eur": 19.939,
       "invested_eur": 16.3102,
       "regime_summary": "BULL_TREND"
+    },
+    {
+      "timestamp": "2027-01-01T12:29:03.896133+00:00",
+      "total_equity_eur": 36.2917,
+      "user_equity_eur": 36.2917,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 19.939,
+      "invested_eur": 16.3527,
+      "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
 }
