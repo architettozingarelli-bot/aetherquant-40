@@ -3,28 +3,28 @@
   "version": "1.0.0",
   "mode": "paper",
   "exchange": "kraken",
-  "last_run_at": "2027-01-01T20:46:09.014047+00:00",
+  "last_run_at": "2027-01-02T01:54:06.793469+00:00",
   "last_optimized_at": "2026-12-31T16:13:50.488869+00:00",
-  "cycle_count": 461,
+  "cycle_count": 462,
   "summary": {
     "initial_capital_eur": 40.0,
-    "total_ecosystem_eur": 36.16,
-    "user_equity_eur": 36.16,
-    "trading_cash_eur": 19.94,
-    "invested_eur": 16.23,
+    "total_ecosystem_eur": 35.38,
+    "user_equity_eur": 35.38,
+    "trading_cash_eur": 35.38,
+    "invested_eur": 0.0,
     "bot_vault_eur": 0.0,
     "bot_share_pct": 10.0,
     "high_water_mark_pnl_eur": 0.0,
-    "user_roi_pct": -9.59,
-    "total_roi_pct": -9.59,
-    "win_rate_pct": 10.0,
-    "profit_factor": 0.05,
-    "total_trades": 10,
-    "current_drawdown_pct": 9.59,
+    "user_roi_pct": -11.55,
+    "total_roi_pct": -11.55,
+    "win_rate_pct": 9.1,
+    "profit_factor": 0.04,
+    "total_trades": 11,
+    "current_drawdown_pct": 11.55,
     "current_tier": 1,
     "current_tier_name": "Seed Explorer",
     "last_regime_summary": "RANGE_ACCUMULATION",
-    "last_selected_strategy": "trend_pullback (BTC/EUR)"
+    "last_selected_strategy": "Attesa Setup Ottimale (Cash EUR)"
   },
   "self_improvement": {
     "generation": 77,
@@ -290,72 +290,78 @@
   },
   "market_overview": {
     "BTC/EUR": {
-      "price_eur": 46588.1,
+      "price_eur": 44427.1,
       "regime": "RANGE_ACCUMULATION",
-      "adx": 18.19,
-      "rsi": 43.52,
-      "atr_pct": 0.61,
-      "slope_pct": 0.128,
+      "adx": 31.09,
+      "rsi": 18.15,
+      "atr_pct": 1.0,
+      "slope_pct": -0.093,
       "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=18.2, RSI=43.5): ideale per Mean-Reversion selettiva."
-    },
-    "ETH/EUR": {
-      "price_eur": 1529.33,
-      "regime": "BULL_TREND",
-      "adx": 24.6,
-      "rsi": 52.7,
-      "atr_pct": 0.69,
-      "slope_pct": 0.36,
-      "confidence": 0.66,
-      "rationale": "Trend rialzista confermato (Prezzo > EMA150, ADX=24.6, slope=+0.36%).",
-      "selected_strategy": "trend_pullback",
-      "signal": "HOLD",
-      "signal_rationale": "In attesa di setup ad aspettativa positiva (trend_pullback)."
-    },
-    "SOL/EUR": {
-      "price_eur": 57.67,
-      "regime": "RANGE_ACCUMULATION",
-      "adx": 12.76,
-      "rsi": 55.02,
-      "atr_pct": 0.8,
-      "slope_pct": 0.242,
-      "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=12.8, RSI=55.0): ideale per Mean-Reversion selettiva.",
-      "selected_strategy": "trend_pullback",
-      "signal": "BUY",
-      "signal_rationale": "Pullback rialzista su EMA28 confermato (RSI 54.2->55.0, WF=+0.06)."
-    },
-    "XRP/EUR": {
-      "price_eur": 0.7128,
-      "regime": "RANGE_ACCUMULATION",
-      "adx": 15.27,
-      "rsi": 56.6,
-      "atr_pct": 0.58,
-      "slope_pct": -0.108,
-      "confidence": 0.65,
-      "rationale": "Mercato laterale/accumulazione (ADX=15.3, RSI=56.6): ideale per Mean-Reversion selettiva.",
+      "rationale": "Mercato laterale/accumulazione (ADX=31.1, RSI=18.2): ideale per Mean-Reversion selettiva.",
       "selected_strategy": "mean_reversion_bb",
       "signal": "HOLD",
       "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
+    },
+    "ETH/EUR": {
+      "price_eur": 1456.28,
+      "regime": "RANGE_ACCUMULATION",
+      "adx": 28.5,
+      "rsi": 24.77,
+      "atr_pct": 1.02,
+      "slope_pct": 0.129,
+      "confidence": 0.65,
+      "rationale": "Mercato laterale/accumulazione (ADX=28.5, RSI=24.8): ideale per Mean-Reversion selettiva.",
+      "selected_strategy": "mean_reversion_bb",
+      "signal": "HOLD",
+      "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
+    },
+    "SOL/EUR": {
+      "price_eur": 54.58,
+      "regime": "RANGE_ACCUMULATION",
+      "adx": 19.25,
+      "rsi": 25.47,
+      "atr_pct": 1.14,
+      "slope_pct": 0.043,
+      "confidence": 0.65,
+      "rationale": "Mercato laterale/accumulazione (ADX=19.2, RSI=25.5): ideale per Mean-Reversion selettiva.",
+      "selected_strategy": "mean_reversion_bb",
+      "signal": "HOLD",
+      "signal_rationale": "In attesa di setup ad aspettativa positiva (mean_reversion_bb)."
+    },
+    "XRP/EUR": {
+      "price_eur": 0.6813,
+      "regime": "BEAR_DEFENSIVE",
+      "adx": 21.52,
+      "rsi": 24.42,
+      "atr_pct": 0.89,
+      "slope_pct": -0.235,
+      "confidence": 0.64,
+      "rationale": "Mercato ribassista (Prezzo < EMA150, slope=-0.23%): attiva difesa capitale.",
+      "selected_strategy": "capital_shield_eur",
+      "signal": "HOLD",
+      "signal_rationale": "Modalità Scudo EUR attiva: mercato ribassista, capitale protetto."
     }
   },
-  "open_positions": [
+  "open_positions": [],
+  "recent_trades": [
     {
+      "trade_id": "1b7a6fdae8",
       "symbol": "BTC/EUR",
       "strategy": "trend_pullback",
       "regime": "BULL_TREND",
       "entry_price": 46903.44,
-      "current_price": 46588.1,
-      "quantity": 0.000348,
-      "market_value_eur": 16.23,
-      "stop_loss": 45992.28426,
-      "take_profit": 48477.25445,
-      "unrealized_pnl_eur": -0.136,
-      "unrealized_pnl_pct": -0.83,
-      "opened_at": "2026-12-31T22:35:10.341565+00:00"
-    }
-  ],
-  "recent_trades": [
+      "exit_price": 44404.88645,
+      "quantity": 0.00034827,
+      "gross_pnl_eur": -0.8702,
+      "fees_eur": 0.0508,
+      "net_pnl_eur": -0.9211,
+      "net_pnl_pct": -0.05638,
+      "bot_share_eur": 0.0,
+      "user_share_eur": -0.9211,
+      "exit_reason": "STOP_LOSS_PROTECTION",
+      "opened_at": "2026-12-31T22:35:10.341565+00:00",
+      "closed_at": "2027-01-02T01:54:06.793469+00:00"
+    },
     {
       "trade_id": "e2a8653a1d",
       "symbol": "SOL/EUR",
@@ -538,15 +544,6 @@
     }
   ],
   "equity_curve": [
-    {
-      "timestamp": "2026-11-26T10:07:13.819645+00:00",
-      "total_equity_eur": 39.1107,
-      "user_equity_eur": 39.1107,
-      "bot_vault_eur": 0.0,
-      "trading_cash_eur": 39.1107,
-      "invested_eur": 0,
-      "regime_summary": "RANGE_ACCUMULATION"
-    },
     {
       "timestamp": "2026-11-26T11:58:01.714496+00:00",
       "total_equity_eur": 39.1107,
@@ -3236,6 +3233,15 @@
       "bot_vault_eur": 0.0,
       "trading_cash_eur": 19.939,
       "invested_eur": 16.2252,
+      "regime_summary": "RANGE_ACCUMULATION"
+    },
+    {
+      "timestamp": "2027-01-02T01:54:06.793469+00:00",
+      "total_equity_eur": 35.3791,
+      "user_equity_eur": 35.3791,
+      "bot_vault_eur": 0.0,
+      "trading_cash_eur": 35.3791,
+      "invested_eur": 0,
       "regime_summary": "RANGE_ACCUMULATION"
     }
   ]
